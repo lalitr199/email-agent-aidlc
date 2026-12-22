@@ -1,0 +1,36 @@
+# VCS and pipeline metadata
+.git
+.github
+.aidlc
+
+# Virtual environments
+.venv
+venv
+
+# Python caches
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+
+# Tests are not shipped
+tests/
+
+# Local secrets
+.env
+.env.*
+
+# Docs (not needed at runtime)
+**/*.md
+
+# Docker build files
+Dockerfile
+.dockerignore
+
+# IDE folders
+.vscode
+.idea
+
+# Logs
+**/*.log
